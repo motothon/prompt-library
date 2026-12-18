@@ -7,7 +7,7 @@ AI実装エージェントへ送る依頼文と修正依頼は、ここにある
 
 ## 収録一覧
 
-収録は次の9つです。
+収録は次の12件です。
 
 - `.claude/skills/prompt-task-request/SKILL.md` は、クラウドのAI実装エージェントへの依頼文を書くとき、人の数行の方針を依頼文に広げるとき、送る前に依頼文を自己点検するときに使います。
 - `.claude/skills/prompt-fix-request/SKILL.md` は、プルリクエストへのレビューと検証の指摘を、AI実装エージェントへの1回の修正依頼にまとめるときに使います。
@@ -18,6 +18,9 @@ AI実装エージェントへ送る依頼文と修正依頼は、ここにある
 - `.claude/skills/prompt-feature-auth-oidc/SKILL.md` は、既存アプリに OIDC ログイン、BFF セッション、API 認可、画面のロール対応を追加するとき、prompt-task-request の骨組みに機能ごとの完了条件・契約・よくある抜けを足すときに使います。
 - `.claude/skills/prompt-feature-db-migration/SKILL.md` は、Flyway 等のマイグレーションと DB 制約を AI 実装エージェントに頼むとき、prompt-task-request の骨組みに機能ごとの完了条件・契約・よくある抜けを足すときに使います。
 - `.claude/skills/prompt-feature-openapi-codegen/SKILL.md` は、OpenAPI 仕様を正として backend と frontend の両側をコード生成するとき、prompt-task-request の骨組みに機能ごとの完了条件・契約・よくある抜けを足すときに使います。
+- `.claude/skills/prompt-feature-web-ui/SKILL.md` は、一覧・絞り込み・ページング・登録・詳細・操作を含む Web 画面を AI 実装エージェントに頼むとき、prompt-task-request の骨組みに機能ごとの完了条件・契約・よくある抜けを足すときに使います。
+- `.claude/skills/prompt-feature-dev-compose/SKILL.md` は、DB や認証サーバーなど開発用の外部サービスを compose で1コマンド起動する設定を AI 実装エージェントに頼むとき、prompt-task-request の骨組みに機能ごとの完了条件・契約・よくある抜けを足すときに使います。
+- `.claude/skills/prompt-feature-verification-and-checks/SKILL.md` は、リポジトリ用の検証スキル作成や再発する指摘の機械チェック（末尾改行・lint・未使用検出など）追加を AI 実装エージェントに頼むとき、prompt-task-request の骨組みに機能ごとの完了条件・契約・よくある抜けを足すときに使います。
 
 ## 変更のしかた
 
