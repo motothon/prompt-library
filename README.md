@@ -7,12 +7,13 @@ AI実装エージェントへ送る依頼文と修正依頼は、ここにある
 
 ## 収録一覧
 
-収録は次の4つです。
+収録は次の5つです。
 
 - `.claude/skills/prompt-task-request/SKILL.md` は、クラウドのAI実装エージェントへの依頼文を書くとき、人の数行の方針を依頼文に広げるとき、送る前に依頼文を自己点検するときに使います。
 - `.claude/skills/prompt-fix-request/SKILL.md` は、プルリクエストへのレビューと検証の指摘を、AI実装エージェントへの1回の修正依頼にまとめるときに使います。
 - `.claude/skills/prompt-feature-state-transition/SKILL.md` は、ワークフローやチケットの状態を変えるAPIをAI実装エージェントに頼むとき、prompt-task-request の骨組みに機能ごとの完了条件・契約・よくある抜けを足すときに使います。
 - `.claude/skills/prompt-feature-crud-api/SKILL.md` は、REST の基本 API（登録・一覧・詳細）をAI実装エージェントに頼むとき、prompt-task-request の骨組みに機能ごとの完了条件・契約・よくある抜けを足すときに使います。
+- `.claude/skills/prompt-feature-auth-oidc/SKILL.md` は、既存アプリに OIDC ログイン、BFF セッション、API 認可、画面のロール対応を追加するとき、prompt-task-request の骨組みに機能ごとの完了条件・契約・よくある抜けを足すときに使います。
 
 ## 変更のしかた
 
